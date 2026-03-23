@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+
+# Local environment files (do not commit secrets)
+.env.local
+.env.*.local
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
